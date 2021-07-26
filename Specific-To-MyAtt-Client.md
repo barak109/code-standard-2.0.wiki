@@ -2,9 +2,9 @@
 
 ### A.
  
-###  * You need to use colors inline if you want to get DarkMode/LightMode changes
+  * You need to use colors inline if you want to get DarkMode/LightMode changes
 
-###  * Colors name should be the color variety and not the use of the color - 
+  * Colors name should be the color variety and not the use of the color - 
 
  Ex:
  <br />
@@ -27,7 +27,7 @@ LIGHT_BLACK
 
 ### B. To see changes
 
-For using the Colors mechanism you need to use 'useColorScheme();' in the root of your component feature.
+* For using the Colors mechanism you need to use 'useColorScheme();' in the root of your component feature.
 
 ```js
 
@@ -42,6 +42,26 @@ export default (): ReactElement => {
 };
 
 ```
+
+ <br />
+
+# 2. i18n - fallback labels
+
+* For fallback labels use our i18n mechanism and there you need to include support with EN and ES.
+
+ <br />
+
+Ex:
+
+ <br />
+
+```
+const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
+```
+
+ <br />
+
+
 
 
 
