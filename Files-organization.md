@@ -8,9 +8,22 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 <br />
 
 # 2. Use folders
-* **Component file in component folder**
+* **Component file in components folder**
 
 * **logic file in utils folder**
+
+ <br />
+  Ex: 
+
+        -card
+             - components
+                          - CardHeader.tsx
+                          - CardContent.tsx
+           |  
+             -  utils
+                          - cardLogic.ts
+           |
+             - Card.tsx
 
 <br />
 
