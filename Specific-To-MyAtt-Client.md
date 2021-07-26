@@ -55,7 +55,7 @@ Ex:
 
  <br />
 
-```
+```js
 import { translate } from '@common/utils/i18n';
 
 const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
@@ -63,7 +63,9 @@ const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcom
 
  <br />
 
+# 3. myAttLogger
 
+* Don't use 'console.log' or 'console.error' to catch errors, use the new logger myAttLogger located in 'myAttLogger.ts'
 
 
 
