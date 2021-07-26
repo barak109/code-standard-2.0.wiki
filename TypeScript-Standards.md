@@ -19,6 +19,8 @@ Key Sections:
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
 * [Reasonable name for parameters](#reasonable-name-for-parameters)
+* [Return function's type](#Return-function's-type)
+
 
 ## ESLint
 
@@ -348,6 +350,23 @@ for(j=0;j<10;j++)
 const firstName = "blala";
 let childCounter;
 for(childCounter=0;childCounter<10;childCounter++)
+
+```
+
+## Return function's type
+
+* Es lint rule- return function type for readability.
+
+ **Bad**
+```ts
+
+const getPartOfDay = () => {... return "morning"}
+
+```
+**Good**
+```ts
+
+const getPartOfDay = (): **string** => {... return "morning"}
 
 ```
 
