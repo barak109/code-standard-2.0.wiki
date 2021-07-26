@@ -12,9 +12,9 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 # 2. Use folders
 Component file in component folder, logic file in utils folder
 
-# 3. Feature folder
+# 3. Feature folders
 
-We support only one way to organize folders in the project.
+We support feature folders to organize new features in our project.
 
 <br />
 
@@ -34,15 +34,11 @@ feature folder must be used per feature : 
 
 <br />
 
-Feature folder - The new approach for new features
+A new feature folder should be created under src/features/myFeatureFolder, and it should contain all stuff that the feature needs including assets (only specifics assets that there is no chance could be reused in other places into the application.)
 
 <br />
 
-A new feature folder should be created under src/features/myFeatureFolder, and it should contains all stuff that the feature needs including assets (only specifics assets that there is no chance they could be reused in other places into the application.)
-
-<br />
-
-![alt text](https://user-images.githubusercontent.com/50053032/126936600-da02fb73-fb43-4d58-b913-1e15869dd4bf.png
+![alt text](https://user-images.githubusercontent.com/50053032/126937444-9c381a12-c3a9-4e54-b90e-58c1952a5faa.png
 )
 
 <br />
