@@ -18,4 +18,8 @@
   While this one mostly applies to external-facing client applications where it may be easier to update the backend than having to deploy a 
   new version of an application across devices
 
+### C. Unlimited processing power:
+  Be processing power can handle complected and long-run processing also can be clone and maintain, so we don't need to worry about the 
+  the device power of the user.
+
 
