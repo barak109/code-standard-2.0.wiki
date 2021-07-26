@@ -296,6 +296,33 @@ These hooks were first added in v7.1.0.
 
 For more information: [Redux Hooks](https://react-redux.js.org/api/hooks#usedispatch)
 
+<br/>
+
+### 8. Don't use direct access to store.getState() inside components, use useSelector.
+
+Ex:
+ <br />
+
+**Bad**  🔴
+
+```
+ const { language } = store.getState()?.globalStateReducer?.globalState;
+```
+
+ <br />
+
+**Good**  ✅
+
+```
+const { language } = useSelector((state: RootState) => state?.globalStateReducer?.globalState);
+```
+
+ <br />
+
+### 9. Each new reducer must be written with Redux Toolkit
+
+   [Redux Toolkit](https://redux-toolkit.js.org/)
+
 
 
 
