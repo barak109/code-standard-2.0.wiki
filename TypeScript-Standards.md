@@ -337,7 +337,7 @@ const SomeComponent = ({ foo }: Props ): React.ReactElement => {
  **Bad**
 ```ts
 
-const i = "blala";
+const fN = "blala";
 let j;
 for(j=0;j<10;j++)
 
