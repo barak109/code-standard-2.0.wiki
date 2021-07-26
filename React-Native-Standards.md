@@ -1,4 +1,4 @@
-
+<br/>
 
 ### 1. Keep components small and function-specific 🤏
 
@@ -270,6 +270,8 @@ export const Card = (props) => {
 ```
 
 Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-state-variables)
+
+## Hooks
 
 ### 8. Redux with Hooks
 React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect().
