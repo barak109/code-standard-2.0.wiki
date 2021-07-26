@@ -1,4 +1,3 @@
-<br/>
 
 ### 1. Keep components small and function-specific 🤏
 
