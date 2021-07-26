@@ -50,3 +50,79 @@ A new feature folder should be created under src/features/myFeatureFolder, and i
 ***All the files that we only use in the feature will be in the featureFolder**
 
 **Generics components (carousel, buttons...) must be located under src/components/common/**
+
+# 4. Component logic
+
+<br />
+
+Component logic will be in other file and not in the component file, for example:
+
+<br />
+
+The logic for WelcomeCenter.tsx will be in WelcomeCenterLogic.ts and not inside Welcome center component
+
+<br />
+
+**Bad**  🔴
+
+<br />
+
+WelcomeCenter.tsx
+
+<br />
+
+```js
+
+const WelcomeCenter = () => 
+{
+
+const getPartOfTheDay = () =>
+{
+.... return "morning"
+}
+
+return <Text>{getPartOfTheDay()}<Text>
+
+}
+
+```
+
+<br />
+
+**Good**  ✅
+
+<br />
+
+WelcomeCenter.tsx
+
+<br />
+
+```js
+import { getPartOfTheDay } from './WelcomeCenterLogic';
+
+const WelcomeCenter = () => 
+{
+
+return <Text>{getPartOfTheDay()}<Text>
+
+}
+
+```
+
+<br />
+
+WelcomeCenterLogic.tsx
+
+<br />
+
+```js
+
+export const getPartOfTheDay = () =>
+{
+.... return "morning"
+}
+
+```
+
+<br />
+
