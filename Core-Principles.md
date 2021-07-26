@@ -8,7 +8,7 @@
 
 # 2. Core business logic should be in the BE
    
-### A. Makes it easy to transition between UI stacks:
+### A. Makes it easy to transition between UI stacks and Web/Mobile:
   If everything not dealing with the User Experience itself is over a backend service, switching to a different technology stack (say from 
   Angular to React, or from WPF to even Flutter) makes the transition all about upgrading the way your users interact with your interface. 
   This takes away the pain of having to rewrite and re-test hundreds of thousands of lines of business logic in a brand new UI framework or 
