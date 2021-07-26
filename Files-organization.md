@@ -12,6 +12,8 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 # 2. Use folders
 Component file in component folder, logic file in utils folder
 
+<br />
+
 # 3. Feature folders
 
 We support feature folders to organize new features in our project.
