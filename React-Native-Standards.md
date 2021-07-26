@@ -114,6 +114,8 @@ const Card = ({}: ): React.ReactElement => {
   };
 ```
 
+<br/>
+
 ### 2. Put style in 'StyleSheet.create'
 
 * One property can be inline, multiple properties need to be in 'StyleSheet.create'
@@ -148,7 +150,9 @@ const styles = StyleSheet.create({
 
 ```
 
-### 4. Don't destructuring big props
+<br/>
+
+### 3. Don't destructuring big props
 
 When you have a lot of props to pass to a single component, don't destructuring
 
@@ -199,22 +203,27 @@ const Card = (props: CardProps): React.ReactElement => {
 
 ```
 
-### 5. testID prop
+<br/>
+
+### 4. testID prop
 
 
 testID prop should be camelCase. E.g. 'backButtonText', 'titleText' 
 
+<br/>
 
 ## Hooks
 
 
-### 6. Functional Components over Class Components
+### 5. Functional Components over Class Components
 
 React introduced the concept of [Hooks](https://reactjs.org/docs/hooks-intro.html) with version 16.8. React Hooks enable us to use state, lifecycle methods and other React features within a functional component. Previously, these were available only within class components.
 
 For benfits read [here](https://reactjs.org/docs/hooks-intro.html#motivation)
 
-### 7. Don't use multiple useState consts
+<br/>
+
+### 6. Don't use multiple useState consts
 
 It makes the code longer and you need to do multiple set_nameOfTheState whenever you need a change. 
 
@@ -270,9 +279,11 @@ export const Card = (props) => {
 
 Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-state-variables)
 
-## Hooks
+<br/>
 
-### 8. Redux with Hooks
+## Redux
+
+### 7. Redux with Hooks
 React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect().
 
 These hooks were first added in v7.1.0.
