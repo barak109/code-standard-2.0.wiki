@@ -29,7 +29,7 @@ const Card = ({}: ): React.ReactElement => {
         };
   
 // example for long jsx that we should move it to another file
-      const renderHoursText = () => {
+      const renderOpeningHours = () => {
         return (
           <Text maxFontSizeMultiplier={blabla} style={blabla}>
             <Text style={[styles.hoursLabelTextStyle, { color: Colors().SPECIAL_DARK_GREY }]}>
@@ -83,7 +83,7 @@ const Card = ({}: ): React.ReactElement => {
     return (
     <View style ={styles.cardStyle}>
     {renderCircle()}
-    {renderHoursText()}
+    {renderOpeningHours()}
     {renderInfoText()}
     </View>
   };
@@ -92,7 +92,7 @@ const Card = ({}: ): React.ReactElement => {
 
 **Good**  ✅
 ```js
-import HoursText from './components/HoursText'
+import OpeningHours from './components/OpeningHours'
 import AccountDetails from './components/AccountDetails'
 
 
@@ -109,7 +109,7 @@ const Card = ({}: ): React.ReactElement => {
     return (
     <View style ={styles.cardStyle}>
     <{renderCircle()}>
-    <HoursText>
+    <OpeningHours>
     <AccountDetails>
     </View>
   };
