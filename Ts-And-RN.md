@@ -91,16 +91,6 @@ Ex:
 const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
 ```
 
- <br />
-
-•  Core business logic should be in the BE
-
-
- <br />
-
-• Short PR's
-
- <br />
 
 
 
