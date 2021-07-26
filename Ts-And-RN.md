@@ -79,10 +79,6 @@ const getPartOfDay = (): **string** => {... return "morning"}
 
  <br />
 
-•  Generic components always will be in the top components folder, and make sure they don't tie the component to a specific feature. 
-
- <br />
-
 •  For fallback labels use our i18n mechanism and there you need to include support with EN and ES.
 
  <br />
@@ -99,9 +95,6 @@ const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcom
 
 •  Core business logic should be in the BE
 
- <br />
-
-• Component logic will be in other file and not in the component file, for example WelcomeCenter.tsx the logic will be in WelcomeCenterLogic.ts
 
  <br />
 
