@@ -23,7 +23,9 @@ Key Sections:
 
   - Always use a Linter
 
-Linting your code is very helpful for preventing minor issues that can escape the eye during development. We use TSLint (written by Palantir) for our linter.
+Linting your code is very helpful for preventing minor issues that can escape the eye during development. 
+
+*In our project we use it and there is already a config for the rules, you just need to install the plugin, and you are free to go.
 
 
 **[top](#table-of-contents)**
@@ -36,19 +38,22 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
   - Prettier: https://github.com/prettier/prettier
 
+*In our project we use it and there is already a config for the rules, you just need to install the plugin, and you are free to go.
 
-## Todo and XXX
 
-`TODO` and `XXX` annotations help you quickly find things that need to be fixed/implemented.
+## Todo
+
+`TODO` annotations help you quickly find things that need to be fixed/implemented.
 
   - Use `// TODO:` to annotate solutions that need to be implemented.
-  - Use `// XXX:` to annotate problems that need to be fixed.
-  - It is best to write code that doesn't need `TODO` and `XXX` annotations, but sometimes it is unavoidable.
+  - It is best to write code that doesn't need `TODO` annotations, but sometimes it is unavoidable.
 
 
 ## Line Length -
   - Lines must not be longer than 180.
   - When a statement runs over 180 lines, it should be broken up, ideally after a comma or operator.
+
+* In our project it's configured in the prettier already.
 
 
 ## Variable and Function
