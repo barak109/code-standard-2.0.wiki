@@ -14,7 +14,7 @@ Component file in component folder, logic file in utils folder
 
 <br />
 
-# 3. Feature folders
+# 3. Feature folder
 
 We support feature folders to organize new features in our project.
 
