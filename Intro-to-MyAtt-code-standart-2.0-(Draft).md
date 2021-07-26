@@ -8,5 +8,8 @@ Welcome to the code-standart-2.0 wiki!
 
 [Unit Tests](https://github.com/barak109/code-standart-2.0/wiki/Unit-Tests)
 
-[React Native Standart](https://github.com/barak109/code-standart-2.0/wiki/React-Native-Standards)
+[React Native](https://github.com/barak109/code-standart-2.0/wiki/React-Native-Standards)
+
+[TypeScript](https://github.com/barak109/code-standart-2.0/wiki/TypeScript-Standards)
+
 
