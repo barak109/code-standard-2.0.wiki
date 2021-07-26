@@ -326,3 +326,25 @@ interface Props {
 
 const SomeComponent = ({ foo }: Props ): React.ReactElement => {
 ```
+
+## Reasonable name for parameters
+
+* Prefer that parameter name will be long but understood, then short and without meaning.
+
+ **Bad**
+```ts
+
+const i = "blala";
+let j;
+for(j=0;j<10;j++)
+
+```
+**Good**
+```ts
+
+const firstName = "blala";
+let childCounter;
+for(childCounter=0;childCounter<10;childCounter++)
+
+```
+
