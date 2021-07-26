@@ -1,4 +1,6 @@
 # 1. Colors
+
+### A.
  
 ###  * You need to use colors inline if you want to get DarkMode/LightMode changes
 
@@ -20,3 +22,27 @@ BLACK_BUTTON_BORDER_FOR_INSURANCE
 ```
 LIGHT_BLACK
 ```
+
+### B. To see changes
+
+For using the Colors mechanism you need to use 'useColorScheme();' in the root of your component feature.
+
+```js
+
+import { useColorScheme } from 'react-native-appearance';
+
+export default (): ReactElement => {
+  useColorScheme();
+
+  return (
+  ...
+  );
+};
+
+```
+
+
+
+
+
+
