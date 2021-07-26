@@ -19,7 +19,7 @@
   new version of an application across devices
 
 ### C. Unlimited processing power:
-  Be processing power can handle complected and long-run processing also can be clone and maintain, so we don't need to worry about the 
-  the device power of the user.
+  BE processing power can handle complected and long-run processing, also it can be clone and maintain, so we don't need to worry about 
+  clients interface.
 
 
