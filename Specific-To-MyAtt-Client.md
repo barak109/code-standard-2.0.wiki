@@ -56,6 +56,8 @@ Ex:
  <br />
 
 ```
+import { translate } from '@common/utils/i18n';
+
 const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
 ```
 
