@@ -98,7 +98,7 @@ WelcomeCenter.tsx
 <br />
 
 ```js
-import { getPartOfTheDay } from './WelcomeCenterLogic';
+import { getPartOfTheDay } from './utils/WelcomeCenterLogic';
 
 const WelcomeCenter = () => 
 {
@@ -125,4 +125,6 @@ export const getPartOfTheDay = () =>
 ```
 
 <br />
+
+### **Note! - If this logic function is a generic function and can be used in other places, please move it to the root utils folder.**
 
