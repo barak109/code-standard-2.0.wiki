@@ -28,8 +28,6 @@ Linting your code is very helpful for preventing minor issues that can escape th
 *In our project we use it and there is already a config for the rules, you just need to install the plugin, and you are free to go.
 
 
-**[top](#table-of-contents)**
-
 ## Prettier
 
   - Always use a formatter
