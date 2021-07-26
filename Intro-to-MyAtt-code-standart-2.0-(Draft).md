@@ -1,10 +1,12 @@
 Welcome to the code-standart-2.0 wiki!
 
-[Files organization](https://github.com/barak109/code-standart-2.0/wiki/Files-organization)
+[Files Organization](https://github.com/barak109/code-standart-2.0/wiki/Files-organization)
 
 [Client Core Principles](https://github.com/barak109/code-standart-2.0/wiki/Core-Principles)
 
 [Specific To MyAtt Client](https://github.com/barak109/code-standart-2.0/wiki/Specific-To-MyAtt-Client)
 
 [Unit Tests](https://github.com/barak109/code-standart-2.0/wiki/Unit-Tests)
+
+[React Native Standart](https://github.com/barak109/code-standart-2.0/wiki/React-Native-Standards)
 
