@@ -1,31 +1,4 @@
 
-# 2. Redux
-  
-###   - Don't use direct access to store.getState() inside components, use useSelector.
-
-Ex:
- <br />
-
-**Bad**  🔴
-
-```
- const { language } = store.getState()?.globalStateReducer?.globalState;
-```
-
- <br />
-
-**Good**  ✅
-
-```
-const { language } = useSelector((state: RootState) => state?.globalStateReducer?.globalState);
-```
-
- <br />
-
-###   - Each new reducer must be written with [Redux Toolkit](https://redux-toolkit.js.org/) only
-
- <br />
-
 # 3. Interfaces 
 
  <br />
