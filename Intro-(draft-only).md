@@ -16,7 +16,8 @@ I like to keep my codebases manageable for not only me, but also my teammates, f
 
 * [TypeScript](https://github.com/barak109/code-standart-2.0/wiki/TypeScript-Standards)
 
-
+<br/>
+<br/>
 
 <p align="center">
 So if you want your team to code like this guy, set and follow conventions.
