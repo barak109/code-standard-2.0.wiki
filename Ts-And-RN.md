@@ -1,25 +1,3 @@
-# 1. Colors
- 
-###  * You need to use colors inline if you want to get DarkMode/LightMode changes
-
-###  * Colors name should be the color variety and not the use of the color - 
-
- Ex:
- <br />
-
-**Bad**  🔴
-
-```
-BLACK_BUTTON_BORDER_FOR_INSURANCE
-```
-
- <br />
-
-**Good**  ✅
-
-```
-LIGHT_BLACK
-```
 
 # 2. Redux
   
@@ -58,11 +36,6 @@ const { language } = useSelector((state: RootState) => state?.globalStateReducer
 
 # 4. General 
 
- <br />
-
-•  Don't allow 'console.log' or 'console.error', use the new logger myAttLogger located in 'myAttLogger.ts'
-
- <br />
 
 •  Use reasonable names for parameters and not const i or 'for(let i=0; i<10…..)'
 
@@ -78,20 +51,6 @@ const { language } = useSelector((state: RootState) => state?.globalStateReducer
 const getPartOfDay = (): **string** => {... return "morning"}
 
  <br />
-
-•  For fallback labels use our i18n mechanism and there you need to include support with EN and ES.
-
- <br />
-
-Ex:
-
- <br />
-
-```
-const { goodMorning, goodAfternoon, goodEvening, goodNight } = translate('welcomeCenter');
-```
-
-
 
 
 
