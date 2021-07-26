@@ -319,9 +319,9 @@ const { language } = useSelector((state: RootState) => state?.globalStateReducer
 
  <br />
 
-### 9. Each new reducer must be written with Redux Toolkit
+### 9. Redux Toolkit
 
-   [Redux Toolkit](https://redux-toolkit.js.org/)
+   * Each new reducer must be written with [Redux Toolkit](https://redux-toolkit.js.org/)
 
 
 
