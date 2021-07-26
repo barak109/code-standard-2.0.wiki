@@ -128,7 +128,7 @@ export const getPartOfTheDay = () =>
 
 <br />
 
-# 4. Interfaces
+# 5. Interfaces
 
 * Types folder - If you have a component of 'Card' and you use inside it only one interface(Props interface) put the interface inside Card.tsx file.
 If you have more than one(interface or enum), create a types folder and add it there.
