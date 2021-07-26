@@ -27,6 +27,7 @@ Linting your code is very helpful for preventing minor issues that can escape th
 
 *In our project we use it and there is already a config for the rules, you just need to install the plugin, and you are free to go.
 
+<br/>
 
 ## Prettier
 
@@ -38,6 +39,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 *In our project we use it and there is already a config for the rules, you just need to install the plugin, and you are free to go.
 
+<br/>
 
 ## Todo
 
@@ -46,6 +48,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
   - Use `// TODO:` to annotate solutions that need to be implemented.
   - It is best to write code that doesn't need `TODO` annotations, but sometimes it is unavoidable.
 
+<br/>
 
 ## Line Length -
   - Lines must not be longer than 180.
@@ -53,6 +56,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 * In our project it's configured in the prettier already.
 
+<br/>
 
 ## Variable and Function
 * Use `camelCase` for variable and function names
@@ -69,6 +73,8 @@ function BarFunc() { }
 var fooVar;
 function barFunc() { }
 ```
+
+<br/>
 
 ## Class
 * Use `PascalCase` for class names.
@@ -101,6 +107,9 @@ class Foo {
     baz() { }
 }
 ```
+
+<br/>
+
 ## Interface
 
 * Use `PascalCase` for name.
@@ -126,6 +135,8 @@ interface Foo {
 }
 ```
 
+<br/>
+
 ## Type
 
 * Use `PascalCase` for name.
@@ -136,6 +147,7 @@ interface Foo {
 
 > Reason: Similar to class
 
+<br/>
 
 ## Namespace
 
@@ -153,6 +165,8 @@ namespace foo {
 namespace Foo {
 }
 ```
+
+<br/>
 
 ## Enum
 
@@ -175,6 +189,8 @@ enum Color {
 }
 ```
 
+<br/>
+
 * Use `PascalCase` for enum member
 
 > Reason: Convention followed by TypeScript team i.e. the language creators e.g `SyntaxKind.StringLiteral`. Also helps with translation (code generation) of other languages into TypeScript.
@@ -191,6 +207,8 @@ enum Color {
     Red
 }
 ```
+
+<br/>
 
 ## Null vs. Undefined
 
@@ -242,6 +260,7 @@ if (error !== null) // does not rule out undefined
 if (error != null) // rules out both null and undefined
 ```
 
+<br/>
 
 ## Quotes
 
@@ -256,11 +275,15 @@ const s1 = 'David';
 const summary = `${s1} walk`;
 ```
 
+<br/>
+
 ## Spaces
 
 * Use `2` spaces. Not tabs.
 
 > Reason: More JavaScript teams do this (e.g. [airbnb](https://github.com/airbnb/javascript), [idiomatic](https://github.com/rwaldron/idiomatic.js), [standard](https://github.com/feross/standard), [npm](https://github.com/npm/npm), [node](https://github.com/nodejs/node), [google/angular](https://github.com/angular/angular/), [facebook/react](https://github.com/facebook/react)). The TypeScript/VSCode teams use 4 spaces but are definitely the exception in the ecosystem.
+
+<br/>
 
 ## Semicolons
 
@@ -268,17 +291,23 @@ const summary = `${s1} walk`;
 
 > Reasons: Explicit semicolons helps language formatting tools give consistent results. Missing ASI (automatic semicolon insertion) can trip new devs e.g. `foo() \n (function(){})` will be a single statement (not two). TC39 [warning on this as well](https://github.com/tc39/ecma262/pull/1062). Example teams: [airbnb](https://github.com/airbnb/javascript), [idiomatic](https://github.com/rwaldron/idiomatic.js), [google/angular](https://github.com/angular/angular/), [facebook/react](https://github.com/facebook/react), [Microsoft/TypeScript](https://github.com/Microsoft/TypeScript/).
 
+<br/>
+
 ## Array
 
 * Annotate arrays as `foos: Foo[]` instead of `foos: Array<Foo>`.
 
 > Reasons: It's easier to read. It's used by the TypeScript team. Makes easier to know something is an array as the mind is trained to detect `[]`.
 
+<br/>
+
 ## Filename
 Name files with .tsx need to be `CamelCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
 Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 
 > Reason: Conventional across many JS teams.
+
+<br/>
 
 ## type vs. interface
 
