@@ -19,7 +19,7 @@ Key Sections:
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
 * [Reasonable name for parameters](#reasonable-name-for-parameters)
-* [Return function's type](#Return-function's-type)
+* [Return function's type](#return-function's-type)
 
 
 ## ESLint
