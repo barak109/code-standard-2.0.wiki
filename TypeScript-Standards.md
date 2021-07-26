@@ -19,7 +19,7 @@ Key Sections:
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
 * [Reasonable name for parameters](#reasonable-name-for-parameters)
-* [Return function's type](#return-function's-type)
+* [Return function type](#return-function-type)
 
 
 ## ESLint
@@ -353,7 +353,9 @@ for(childCounter=0;childCounter<10;childCounter++)
 
 ```
 
-## Return function's type
+<br/>
+
+## Return function type
 
 * Es lint rule- return function type for readability.
 
