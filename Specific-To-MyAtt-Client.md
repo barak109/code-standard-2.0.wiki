@@ -23,6 +23,8 @@ BLACK_BUTTON_BORDER_FOR_INSURANCE
 LIGHT_BLACK
 ```
 
+ <br />
+
 ### B. To see changes
 
 For using the Colors mechanism you need to use 'useColorScheme();' in the root of your component feature.
