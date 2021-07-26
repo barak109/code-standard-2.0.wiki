@@ -18,6 +18,7 @@ Key Sections:
 * [Annotate Arrays as `Type[]`](#array)
 * [File Names](#filename)
 * [`type` vs `interface`](#type-vs-interface)
+* [Reasonable name for parameters](#reasonable-name-for-parameters)
 
 ## ESLint
 
@@ -326,6 +327,8 @@ interface Props {
 
 const SomeComponent = ({ foo }: Props ): React.ReactElement => {
 ```
+
+<br/>
 
 ## Reasonable name for parameters
 
