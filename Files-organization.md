@@ -126,3 +126,11 @@ export const getPartOfTheDay = () =>
 
 ### **Note! - If this logic function is a generic function and can be used in other places, please move it to the root utils folder.**
 
+<br />
+
+# 4. Interfaces
+
+* Types folder - If you have a component of 'Card' and you use inside it only one interface(Props interface) put the interface inside Card.tsx file.
+If you have more than one(interface or enum), create a types folder and add it there.
+
+* Generic type - an interface that has been used in multiple places will be added inside @models.
