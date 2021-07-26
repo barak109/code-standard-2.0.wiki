@@ -40,7 +40,10 @@ Feature folder - The new approach for new features
 
 A new feature folder should be created under src/features/myFeatureFolder, and it should contains all stuff that the feature needs including assets (only specifics assets that there is no chance they could be reused in other places into the application.)
 
+<br />
 
+![alt text](https://user-images.githubusercontent.com/50053032/126936600-da02fb73-fb43-4d58-b913-1e15869dd4bf.png
+)
 
 <br />
 
