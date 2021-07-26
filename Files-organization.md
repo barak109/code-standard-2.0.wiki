@@ -45,7 +45,7 @@ feature folder must be used per feature : 
 
 <br />
 
-     - must include its own state management
+     - prefer to include its own state management
 
 <br />
 
