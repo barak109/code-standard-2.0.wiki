@@ -1,6 +1,6 @@
  
 # 1. Filename
-Name files with .tsx need to be `CamelCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
+Name files with .tsx need to be `PascalCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
 Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 
 > Reason: Conventional across many JS teams.
@@ -8,9 +8,9 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 <br />
 
 # 2. Use folders
-* **Component file in components folder**
+* **Component file into components folder**
 
-* **logic file in utils folder**
+* **logic file into utils folder**
 
  <br />
   Ex: 
