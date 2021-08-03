@@ -12,7 +12,7 @@ Test files in __tests__ folder
 * Do not allow console.log or console.error, use the new logger [myAttLogger]
 * Make sure there is no “any” in the code, only real type. If any is really necessary prefer Record<string, any>
 * No [letter variable](https://softwareengineering.stackexchange.com/questions/285288/is-the-use-of-one-letter-variables-encouraged) e.g. for(let i=0; i<10…..), in general use self explained variable names
-* Return value type at the end of each function
+* [Return value](https://github.com/typescript-eslint/typescript-eslint/blob/master/packages/eslint-plugin/docs/rules/explicit-function-return-type.md) type at the end of each function
 * Each new reducer must be written with redux toolkit only
 * If the PR contains some common/components modification, make sure they do not tie the component to a specific feature (adding specific analytics into a general component for example)
 * No more hard coded cato or labels fallback, each fallback must be taken from i18n
