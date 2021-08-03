@@ -1,6 +1,6 @@
 ## First sight:
-* New file according to [folder](https://github.com/barak109/code-standart-2.0/wiki/Files-organization#2-use-folders), PascalCase.tsx for components [+ new folder in camelCase] camelCase.ts for others service.
-* Component file in component folder, service file, in services/utils folders….
+* New file according to [convention](https://github.com/barak109/code-standart-2.0/wiki/Files-organization), PascalCase.tsx for components [+ new folder in camelCase] camelCase.ts for others service.
+* Component file in component [folder](https://github.com/barak109/code-standart-2.0/wiki/Files-organization#2-use-folders), service file, in services/utils folders….
 Test files in __tests__ folder
 * Mock files with extension *.mock.ts or *.mock.json ONLY and located in __tests__ folder
  
