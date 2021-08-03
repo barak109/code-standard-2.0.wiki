@@ -21,6 +21,6 @@ Test files in __tests__ folder
  
 ## UT:  
 * New test with testing library only, even if the existing file contains enzyme tests, invest time to do the new tests with testing library  - modifying existing enzyme test is allowed but not adding new ones.
-* Use Comment // Arrange // Act // Assert in each test.
-* Use “it” rather than “test” and check that the test title is in comprehensible English – self descriptive – correct sentence start with  it(“Should……”, ()=> ……
+* Use Comment [// Arrange // Act // Assert](https://medium.com/@pjbgf/title-testing-code-ocd-and-the-aaa-pattern-df453975ab80) in each test.
+* Use [“it”](https://jestjs.io/docs/api#testname-fn-timeout) rather than “test” and check that the test title is in comprehensible English – self descriptive – correct sentence start with  it(“Should……”, ()=> ……
  
