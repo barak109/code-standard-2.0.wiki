@@ -180,8 +180,8 @@ namespace Foo {
 **Bad**
 ```ts
 enum color {
- RED,
- BLUE
+ red,
+ blue
 }
 ```
 **Good**
@@ -194,22 +194,6 @@ enum Color {
 
 <br/>
 
-* Use `PascalCase` for enum member
-
-> Reason: Convention followed by TypeScript team i.e. the language creators e.g `SyntaxKind.StringLiteral`. Also helps with translation (code generation) of other languages into TypeScript.
-
-**Bad**
-```ts
-enum Color {
-    red
-}
-```
-**Good**
-```ts
-enum Color {
-    Red
-}
-```
 
 <br/>
 
@@ -300,7 +284,8 @@ const summary = `${s1} walk`;
 
 * Annotate arrays as `foos: Foo[]` instead of `foos: Array<Foo>`.
 
-> Reasons: It's easier to read. It's used by the TypeScript team. Makes easier to know something is an array as the mind is trained to detect `[]`.
+> Reasons: It's easier to read. It's used by the TypeScript team. Makes it easier to know something is an array as the mind is trained to detect `[]`.
+
 
 <br/>
 
