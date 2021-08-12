@@ -1,7 +1,8 @@
  
 # 1. Filename
-Name files with .tsx need to be `PascalCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
-Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
+- File name with .tsx needs to be `PascalCase`. E.g. `Accordion.tsx`, `MyControl.tsx`,
+- File name with .ts needs to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
+- Folder name needs to be `camelCase`. E.g.  `welcomeCenter`, `utils` etc.
 
 > Reason: Conventional across many JS teams.
 
