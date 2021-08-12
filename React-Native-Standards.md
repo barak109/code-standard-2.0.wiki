@@ -301,6 +301,9 @@ For more information: [Redux Hooks](https://react-redux.js.org/api/hooks#usedisp
 
 ### 8. Don't use direct access to store.getState() inside components, use useSelector.
 
+- Also don't distructure a property as I mentioned in the "Bad" section
+ because it will cause a new rendering for any changed parameter in "globalState".
+
 Ex:
  <br />
 
@@ -315,7 +318,7 @@ Ex:
 **Good**  ✅
 
 ```
-const { language } = useSelector((state: RootState) => state?.globalStateReducer?.globalState);
+const language  = useSelector((state: RootState) => state?.globalStateReducer?.globalState.language);
 ```
 
  <br />
