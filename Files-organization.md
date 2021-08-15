@@ -63,7 +63,7 @@ A new feature folder should be created under src/features/myFeatureFolder, and i
 
 ***All the files that we only use in the feature will be in the featureFolder**
 
-***Assets files will be inside the root assets folder **
+***Assets files will be inside the root assets folder**
 
 **Generics components (carousel, buttons...) must be located under src/components/common/**
 
