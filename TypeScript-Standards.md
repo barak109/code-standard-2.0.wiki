@@ -299,21 +299,33 @@ Name files with .ts need to be `camelCase`. E.g.  `utils.ts`, `map.ts` etc.
 
 ## type vs. interface
 
-* Use `type` when you need a union or intersection:
+Much of the time, a simple type alias to an object type acts very similarly to an interface.
+
+```ts
+
+interface Foo { prop: string }
+
+type Bar = { prop: string };
 
 ```
-type Props = DeviceProps & DispatchProps & NavigationProps<{}>
 
-```
-* Use `interface`  called **Props** if it doesn't export 
+However, and as soon as you need to compose two or more types, you have the option of extending those types with an interface, or intersecting them in a type alias, and that's when the differences start to matter.
 
-```
-interface Props {
-  foo: string;
-}
+Interfaces create a single flat object type that detects property conflicts, which are usually important to resolve! Intersections on the other hand just recursively merge properties, and in some cases produce never. Interfaces also display consistently better, whereas type aliases to intersections can't be displayed in part of other intersections. Type relationships between interfaces are also cached, as opposed to intersection types as a whole. A final noteworthy difference is that when checking against a target intersection type, every constituent is checked before checking against the "effective"/"flattened" type.
 
-const SomeComponent = ({ foo }: Props ): React.ReactElement => {
+For this reason, extending types with interfaces/extends is suggested over creating intersection types.
+
+```ts
+
+- type Foo = Bar & Baz & {
+-     someProp: string;
+- }
++ interface Foo extends Bar, Baz {
++     someProp: string;
++ }
 ```
+
+https://github.com/microsoft/TypeScript/wiki/Performance#preferring-interfaces-over-intersections
 
 <br/>
 
