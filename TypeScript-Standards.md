@@ -68,13 +68,13 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 **Bad**
 ```ts
-var FooVar;
+const FooVar;
 function BarFunc() { }
 ```
 **Good**
 ```ts
-var fooVar;
-function barFunc() { }
+const fooVar;
+const barFunc = () => {}
 ```
 
 <br/>
@@ -152,25 +152,6 @@ interface Foo {
 
 <br/>
 
-## Namespace
-
-* Use `PascalCase` for names
-
-> Reason: Convention followed by the TypeScript team. Namespaces are effectively just a class with static members. Class names are `PascalCase` => Namespace names are `PascalCase`
-
-**Bad**
-```ts
-namespace foo {
-}
-```
-**Good**
-```ts
-namespace Foo {
-}
-```
-
-<br/>
-
 ## Enum
 
 * Use `PascalCase` for enum names
@@ -223,28 +204,6 @@ cb(undefined)
 **Good**
 ```ts
 cb(null)
-```
-
-* Use *truthy* check for **objects** being `null` or `undefined`
-
-**Bad**
-```ts
-if (error === null)
-```
-**Good**
-```ts
-if (error)
-```
-
-* Use `== null` / `!= null` (not `===` / `!==`) to check for `null` / `undefined` on primitives as it works for both `null`/`undefined` but not other falsy values (like `''`, `0`, `false`) e.g.
-
-**Bad**
-```ts
-if (error !== null) // does not rule out undefined
-```
-**Good**
-```ts
-if (error != null) // rules out both null and undefined
 ```
 
 <br/>
@@ -365,7 +324,7 @@ const getPartOfDay = () => {... return "morning"}
 **Good**
 ```ts
 
-const getPartOfDay = (): **string** => {... return "morning"}
+const getPartOfDay = (): string => {... return "morning"}
 
 ```
 
