@@ -25,26 +25,6 @@ LIGHT_BLACK
 
  <br />
 
-### B. To see changes
-
-* For using the Colors mechanism you need to use 'useColorScheme();' in the root of your component feature.
-
-```js
-
-import { useColorScheme } from 'react-native-appearance';
-
-export default (): ReactElement => {
-  useColorScheme();
-
-  return (
-  ...
-  );
-};
-
-```
-
- <br />
-
 # 2. i18n - fallback labels
 
 * For fallback labels use our i18n mechanism and there you need to include support with EN and ES.
