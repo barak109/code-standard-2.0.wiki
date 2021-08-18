@@ -18,11 +18,12 @@
 
         -card
              - components
+                  -cardHeader
                           - CardHeader.tsx
-                          - CardContent.tsx
-           |  
+                  -cardContent
+                          - cardContent.tsx           |  
              -  utils
-                          - cardLogic.ts
+                  - cardLogic.ts
            |
              - Card.tsx
 
