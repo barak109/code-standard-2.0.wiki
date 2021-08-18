@@ -7,10 +7,9 @@
 
         -card
              - __tests__
-                          - Card.test.tsx
-           |  
-             - __mocks__
+                      - __mocks__
                           - Card.mock.json Or Card.mock.ts
+                      - Card.test.tsx
            |
              - Card.tsx
 
@@ -63,7 +62,7 @@ Even if the existing file contains enzyme tests, invest the time to write new te
 
  <br />
 
- Use “it” rather than “test” and try to start it with "Should" - 
+ Use “it” or “test” and try to start it with "Should" - 
   correct sentence start with it(“Should……”, ()=> ……
 
  <br />
