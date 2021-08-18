@@ -305,9 +305,11 @@ Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-
 
 ```js
 
-const imageSource = isDarkMode() ? whiteCloseIcon : darkCloseIcon ;
 
   const CloseIcon = (): ReactElement => {
+
+  const imageSource = isDarkMode() ? whiteCloseIcon : darkCloseIcon ;
+
     if (textLabelButton && textLabelButton.length > 0) {
       return <AleckRegularLabel style={textLabelButtonStyle}>{textLabelButton}</AleckRegularLabel>;
     }
