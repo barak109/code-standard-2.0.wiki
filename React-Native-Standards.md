@@ -151,10 +151,10 @@ const styles = StyleSheet.create({
 
 <br/>
 
-### 3. Don't destructure big props and don't use big props interfaces
+### 3. Don't destructure big props and don't use big interfaces for props use
 
-*When you have a lot of props to pass to a single component, don't restructuring
-* Don't pass to component too many properties.
+* If you have many props to a single component, don't destructure it
+* Don't pass too many properties to a component.
 
 **Bad**  🔴
 
