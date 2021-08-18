@@ -184,8 +184,10 @@ const Card = ({
 }: CardProps): React.ReactElement => {
   
   return (
-    <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
-    </View>
+    <Text style ={styles.storeName}>
+{storeName}
+    </Text>
+// and etc...
   );
 };
 ```
@@ -196,8 +198,10 @@ const Card = ({
 const Card = (props: CardProps): React.ReactElement => {
   
   return (
-    <View style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
-    </View>
+    <Text style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
+     {props.storeName}
+    </Text>
+// and etc...
   );
 };
 
