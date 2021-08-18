@@ -292,16 +292,10 @@ Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-
 
 ```js
 
-  const CloseIcon = (): ReactElement => {
-    if (textLabelButton && textLabelButton.length > 0) {
-      return <AleckRegularLabel style={textLabelButtonStyle}>{textLabelButton}</AleckRegularLabel>;
-    }
-    if (customIcon) {
-      return customIcon;
-    } else {
-      return isDarkMode() ? <Image style={iconStyle} source={whiteCloseIcon} /> : <Image style={iconStyle} source={darkCloseIcon} />;
-    }
-  };
+const CloseIcon = () => {
+  return( isDarkMode() ? <Image style={iconStyle} source={whiteCloseIcon} /> : <Image style={iconStyle} source={darkCloseIcon} />;
+  )
+};
 
 ```
 
@@ -309,20 +303,13 @@ Support [Link](https://reactjs.org/docs/hooks-faq.html#should-i-use-one-or-many-
 
 ```js
 
-
-  const CloseIcon = (): ReactElement => {
+const CloseIcon = () => {
 
   const imageSource = isDarkMode() ? whiteCloseIcon : darkCloseIcon ;
 
-    if (textLabelButton && textLabelButton.length > 0) {
-      return <AleckRegularLabel style={textLabelButtonStyle}>{textLabelButton}</AleckRegularLabel>;
-    }
-    if (customIcon) {
-      return customIcon;
-    } else {
-      return <Image style={iconStyle} source={imageSource} />;
-    }
-  };
+  return( isDarkMode() ? <Image style={iconStyle} source={whiteCloseIcon} /> : <Image style={iconStyle} source={darkCloseIcon} />;
+  )
+};
 ```
 
 
