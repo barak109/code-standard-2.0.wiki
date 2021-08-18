@@ -118,7 +118,6 @@ const Card = ({}: ): React.ReactElement => {
 
 ### 2. Put style in 'StyleSheet.create'
 
-* One property can be inline, multiple properties need to be in 'StyleSheet.create'
 
 **Bad**  🔴
 
