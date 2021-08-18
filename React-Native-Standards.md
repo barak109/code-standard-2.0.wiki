@@ -185,9 +185,9 @@ const Card = ({
   
   return (
     <Text style ={styles.storeName}>
-{storeName}
+    {storeName}
     </Text>
-// and etc...
+ // and etc...
   );
 };
 ```
@@ -201,7 +201,7 @@ const Card = (props: CardProps): React.ReactElement => {
     <Text style={[{ paddingHorizontal, height }, isLast ? { width: SCREEN_WIDTH } : { width }]}>
      {props.storeName}
     </Text>
-// and etc...
+ // and etc...
   );
 };
 
