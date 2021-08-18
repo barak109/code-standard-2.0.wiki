@@ -307,7 +307,7 @@ const CloseIcon = () => {
 
   const imageSource = isDarkMode() ? whiteCloseIcon : darkCloseIcon ;
 
-  return( isDarkMode() ? <Image style={iconStyle} source={whiteCloseIcon} /> : <Image style={iconStyle} source={darkCloseIcon} />;
+  return( <Image style={iconStyle} source={imageSource} />;
   )
 };
 ```
