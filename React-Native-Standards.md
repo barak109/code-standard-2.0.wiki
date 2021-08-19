@@ -298,6 +298,16 @@ const CloseIcon = () => {
 };
 
 ```
+Or
+
+```js
+
+const CloseIcon = () => {
+  return( <Image style={iconStyle} source={isDarkMode() ? whiteCloseIcon : darkCloseIcon} />;
+  )
+};
+
+```
 
 **Good**   ✅
 
