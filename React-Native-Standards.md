@@ -99,7 +99,6 @@ const Card = ({}: ): React.ReactElement => {
    
     return (
     <View style ={styles.cardStyle}>
-    <{renderCircle()}>
     <OpeningHours>
     <AccountDetails>
     </View>
