@@ -97,14 +97,6 @@ import AccountDetails from './components/AccountDetails'
 
 const Card = ({}: ): React.ReactElement => {
    
-// example for short jsx, it's ok to create it in the component
-  const renderCircle = () => {
-        return (
-           <View><View/>
-           <View><View/>
-        );
-        };
-   
     return (
     <View style ={styles.cardStyle}>
     <{renderCircle()}>
