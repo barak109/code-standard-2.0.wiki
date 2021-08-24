@@ -317,9 +317,43 @@ const CloseIcon = () => {
 <br/>
 
 
+### 8. Don't use anonymous functions inside JSX handlers
+
+Since anonymous functions aren’t assigned an identifier (via const/let/var), they aren’t persistent whenever this functional component inevitably gets rendered again. This causes JavaScript to allocate new memory each time this component is re-rendered instead of allocating a single piece of memory only once when using “named functions”.
+
+https://www.digitalocean.com/community/tutorials/react-keep-react-fast
+
+**Bad**  🔴
+
+```js
+
+const CloseIcon = () => {
+  return( <Button onPress = {()=> {someFunc(1,2)} }>;
+  )
+};
+
+```
+
+**Good**   ✅
+
+```js
+
+const onPressCloseIcon = () =>
+{
+someFunc(1,2)
+}
+const CloseIcon = () => {
+  return( <Button onPress = { onPressCloseIcon }>;
+  )
+};
+
+```
+
+<br/>
+
 ## Redux
 
-### 8. Redux with Hooks
+### 9. Redux with Hooks
 
 React Redux now offers a set of hook APIs as an alternative to the existing connect() Higher Order Component. These APIs allow you to subscribe to the Redux store and dispatch actions, without having to wrap your components in connect().
 
@@ -335,7 +369,7 @@ For more information: [Redux Hooks](https://react-redux.js.org/api/hooks#usedisp
 
 <br/>
 
-### 9. Don't use direct access to store.getState() inside components, use useSelector.
+### 10. Don't use direct access to store.getState() inside components, use useSelector.
 
 - Also don't distructure a property as I mentioned in the "Bad" section
  because it will cause a new rendering for any changed parameter in "globalState".
@@ -359,7 +393,7 @@ const language  = useSelector((state: RootState) => state?.globalStateReducer?.g
 
  <br />
 
-### 10. Redux Toolkit
+### 11. Redux Toolkit
 
    * Each new reducer must be written with [Redux Toolkit](https://redux-toolkit.js.org/)
 
