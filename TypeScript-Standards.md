@@ -48,7 +48,7 @@ Formatting your code is very helpful for readability. When working in teams, it 
 
 `TODO` annotations help you quickly find things that need to be fixed/implemented.
 
-  - Use `// TODO:` to annotate solutions that need to be implemented.
+  - Use `// TODO:[your ATTUID]` to annotate solutions that need to be implemented.
   - It is best to write code that doesn't need `TODO` annotations, but sometimes it is unavoidable.
 
 <br/>
